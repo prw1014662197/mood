@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 模型权重（太大，GitHub 单文件限 100MB）
+*.pth
+*.pt
+*.onnx
+*.weights
+
+# 视频和图片产物
+output/
+pro_video/
+*.mp4
+*.avi
+*.jpg
+*.png
+
+# 敏感信息（必须忽略！）
+.env
+config.py
+secrets.json
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
